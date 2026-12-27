@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wine Class Classifier</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Wine Class Classifier</h1>
+      <p class="subtitle">Predicts wine cultivar <strong>class 0, 1, or 2</strong> from 13 chemical features.</p>
+    </header>
+
+    <form id="predict-form" class="card">
+      <div id="fields-grid" class="grid"></div>
+      <div class="actions">
+        <button type="submit">Predict Class</button>
+        <button type="button" id="sample-btn" class="secondary">Fill Sample Values</button>
+      </div>
+    </form>
+
+    <section id="result" class="card hidden" aria-live="polite">
+      <h2>Prediction</h2>
+      <div id="pred-value" class="big-value">—</div>
+    </section>
+
+    <section id="error" class="card error hidden" role="alert"></section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
